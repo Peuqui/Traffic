@@ -11,33 +11,33 @@
   <line stroke="#8b949e" stroke-width="1" opacity="0.28" x1="55" y1="80.0" x2="776" y2="80.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="84.0" text-anchor="end">200</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55.0" y="318" text-anchor="middle">Feb 2026</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="105.2" y="318" text-anchor="middle">Mar</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="183.1" y="318" text-anchor="middle">Apr</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="258.5" y="318" text-anchor="middle">May</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="336.4" y="318" text-anchor="middle">Jun</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="411.7" y="318" text-anchor="middle">Jul</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="489.6" y="318" text-anchor="middle">Aug</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="567.5" y="318" text-anchor="middle">Sep</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="642.9" y="318" text-anchor="middle">Oct</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="720.7" y="318" text-anchor="middle">Nov</text>
-  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,216.2 72.6,249.0 90.2,226.1 107.8,252.2 125.3,263.1 142.9,262.0 160.5,252.2 178.1,229.3 195.7,245.7 213.3,220.6 230.9,169.4 248.4,233.7 266.0,235.9 283.6,240.2 301.2,238.0 318.8,185.7 336.4,263.1 354.0,250.0 371.5,243.5 389.1,233.7 406.7,234.8 424.3,251.1 441.9,255.5 459.5,266.4 477.0,276.2 494.6,270.8 512.2,128.0 529.8,275.1 547.4,279.5 565.0,270.8 582.6,251.1 600.1,264.2 617.7,252.2 635.3,244.6 652.9,229.3 670.5,229.3 688.1,240.2 705.7,284.9 723.2,283.8 740.8,292.5 758.4,295.8 776.0,276.2"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="104.0" y="318" text-anchor="middle">Mar</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="180.1" y="318" text-anchor="middle">Apr</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="253.6" y="318" text-anchor="middle">May</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="329.7" y="318" text-anchor="middle">Jun</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="403.2" y="318" text-anchor="middle">Jul</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="479.3" y="318" text-anchor="middle">Aug</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="555.3" y="318" text-anchor="middle">Sep</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="628.9" y="318" text-anchor="middle">Oct</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="704.9" y="318" text-anchor="middle">Nov</text>
+  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,216.2 72.2,249.0 89.3,226.1 106.5,252.2 123.7,263.1 140.8,262.0 158.0,252.2 175.2,229.3 192.3,245.7 209.5,220.6 226.7,169.4 243.8,233.7 261.0,235.9 278.2,240.2 295.3,238.0 312.5,185.7 329.7,263.1 346.8,250.0 364.0,243.5 381.2,233.7 398.3,234.8 415.5,251.1 432.7,255.5 449.8,266.4 467.0,276.2 484.2,270.8 501.3,128.0 518.5,275.1 535.7,279.5 552.8,270.8 570.0,251.1 587.2,264.2 604.3,252.2 621.5,244.6 638.7,229.3 655.8,229.3 673.0,240.2 690.2,284.9 707.3,283.8 724.5,292.5 741.7,295.8 758.8,276.2 776.0,295.8"/>
   <rect fill="#2f81f7" x="55" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">NarcoCalc (20)</text>
-  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="688.1,298.0 705.7,298.0 723.2,184.6 740.8,247.9 758.4,291.5 776.0,290.4"/>
-  <rect fill="#d29922" x="180.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="194.0" y="45">Mundwerk (7)</text>
-  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="652.9,298.0 670.5,298.0 688.1,193.4 705.7,256.6 723.2,281.6 740.8,275.1 758.4,254.4 776.0,275.1"/>
-  <rect fill="#3fb950" x="292.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="306.0" y="45">GPU-Orc (21)</text>
-  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="652.9,246.8 670.5,219.5 688.1,245.7 705.7,253.3 723.2,278.4 740.8,227.2 758.4,249.0 776.0,279.5"/>
-  <rect fill="#db61a2" x="404.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="418.0" y="45">STT-Suite (17)</text>
-  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="670.5,298.0 688.1,257.7 705.7,232.6 723.2,238.0 740.8,258.8 758.4,244.6 776.0,242.4"/>
-  <rect fill="#a371f7" x="529.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="543.0" y="45">Traffic (51)</text>
-  <polyline fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" points="652.9,294.7 670.5,259.9 688.1,240.2 705.7,292.5 723.2,293.6 740.8,292.5 758.4,295.8 776.0,280.6"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">NarcoCalc (2)</text>
+  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="673.0,298.0 690.2,298.0 707.3,184.6 724.5,247.9 741.7,291.5 758.8,290.4 776.0,292.5"/>
+  <rect fill="#d29922" x="173.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="187.5" y="45">Mundwerk (5)</text>
+  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="638.7,298.0 655.8,298.0 673.0,193.4 690.2,256.6 707.3,281.6 724.5,275.1 741.7,254.4 758.8,275.1 776.0,298.0"/>
+  <rect fill="#3fb950" x="285.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="299.5" y="45">GPU-Orc (0)</text>
+  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="638.7,246.8 655.8,219.5 673.0,245.7 690.2,253.3 707.3,278.4 724.5,227.2 741.7,249.0 758.8,279.5 776.0,275.1"/>
+  <rect fill="#db61a2" x="391.0" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (21)</text>
+  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="655.8,298.0 673.0,257.7 690.2,232.6 707.3,238.0 724.5,258.8 741.7,244.6 758.8,242.4 776.0,293.6"/>
+  <rect fill="#a371f7" x="516.0" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="530.0" y="45">Traffic (4)</text>
+  <polyline fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" points="638.7,294.7 655.8,259.9 673.0,240.2 690.2,292.5 707.3,293.6 724.5,292.5 741.7,295.8 758.8,280.6 776.0,298.0"/>
   <rect fill="#f0883e" x="55" y="52" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="61">Grafana-Dashboards (16)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="61">Grafana-Dashboards (0)</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="80" x2="55" y2="298"/>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="298" x2="776" y2="298"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="332">unique cloners per day, summed per week from Monday</text>

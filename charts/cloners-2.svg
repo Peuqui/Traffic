@@ -23,18 +23,18 @@
   <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,216.2 72.2,249.0 89.3,226.1 106.5,252.2 123.7,263.1 140.8,262.0 158.0,252.2 175.2,229.3 192.3,245.7 209.5,220.6 226.7,169.4 243.8,233.7 261.0,235.9 278.2,240.2 295.3,238.0 312.5,185.7 329.7,263.1 346.8,250.0 364.0,243.5 381.2,233.7 398.3,234.8 415.5,251.1 432.7,255.5 449.8,266.4 467.0,276.2 484.2,270.8 501.3,128.0 518.5,275.1 535.7,279.5 552.8,270.8 570.0,251.1 587.2,264.2 604.3,252.2 621.5,244.6 638.7,229.3 655.8,229.3 673.0,240.2 690.2,284.9 707.3,283.8 724.5,292.5 741.7,295.8 758.8,276.2 776.0,295.8"/>
   <rect fill="#2f81f7" x="55" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">NarcoCalc (2)</text>
-  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="673.0,298.0 690.2,298.0 707.3,184.6 724.5,247.9 741.7,291.5 758.8,290.4 776.0,288.2"/>
+  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="673.0,298.0 690.2,298.0 707.3,184.6 724.5,247.9 741.7,291.5 758.8,290.4 776.0,287.1"/>
   <rect fill="#d29922" x="173.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="187.5" y="45">Mundwerk (9)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="187.5" y="45">Mundwerk (10)</text>
   <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="638.7,298.0 655.8,298.0 673.0,193.4 690.2,256.6 707.3,281.6 724.5,275.1 741.7,254.4 758.8,275.1 776.0,296.9"/>
-  <rect fill="#3fb950" x="285.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="299.5" y="45">GPU-Orc (1)</text>
-  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="638.7,246.8 655.8,219.5 673.0,245.7 690.2,253.3 707.3,278.4 724.5,227.2 741.7,249.0 758.8,279.5 776.0,258.8"/>
-  <rect fill="#db61a2" x="391.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (36)</text>
-  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="655.8,298.0 673.0,257.7 690.2,232.6 707.3,238.0 724.5,258.8 741.7,244.6 758.8,242.4 776.0,289.3"/>
-  <rect fill="#a371f7" x="516.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="530.0" y="45">Traffic (8)</text>
+  <rect fill="#3fb950" x="292.0" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="306.0" y="45">GPU-Orc (1)</text>
+  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="638.7,246.8 655.8,219.5 673.0,245.7 690.2,253.3 707.3,278.4 724.5,227.2 741.7,249.0 758.8,279.5 776.0,255.5"/>
+  <rect fill="#db61a2" x="397.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="411.5" y="45">STT-Suite (39)</text>
+  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="655.8,298.0 673.0,257.7 690.2,232.6 707.3,238.0 724.5,258.8 741.7,244.6 758.8,242.4 776.0,283.8"/>
+  <rect fill="#a371f7" x="522.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="536.5" y="45">Traffic (13)</text>
   <polyline fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" points="638.7,294.7 655.8,259.9 673.0,240.2 690.2,292.5 707.3,293.6 724.5,292.5 741.7,295.8 758.8,280.6 776.0,298.0"/>
   <rect fill="#f0883e" x="55" y="52" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="61">Grafana-Dashboards (0)</text>

@@ -11,7 +11,7 @@
 Views from each referring site in the 14 days up to the date, newest first. Days without a snapshot
 leave a gap.
 
-| Site | 04.12.2026 | 20.11.2026 | 06.11.2026 |
+| Site | 05.12.2026 | 21.11.2026 | 07.11.2026 |
 |---|---:|---:|---:|
-| Google |  |  | 1 |
 | Bing |  | 1 |  |
+| Google |  |  | 1 |

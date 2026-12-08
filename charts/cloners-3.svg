@@ -11,19 +11,20 @@
   <line stroke="#8b949e" stroke-width="1" opacity="0.28" x1="55" y1="80.0" x2="776" y2="80.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="84.0" text-anchor="end">20</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55.0" y="318" text-anchor="middle">Oct 2026</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="402.6" y="318" text-anchor="middle">Nov</text>
-  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,287.1 145.1,210.8 235.2,101.8 325.4,232.6 415.5,265.3 505.6,243.5 595.8,287.1 685.9,287.1 776.0,287.1"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="364.0" y="318" text-anchor="middle">Nov</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="707.3" y="318" text-anchor="middle">Dec</text>
+  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,287.1 135.1,210.8 215.2,101.8 295.3,232.6 375.4,265.3 455.6,243.5 535.7,287.1 615.8,287.1 695.9,287.1 776.0,298.0"/>
   <rect fill="#2f81f7" x="55" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">sandbox-install (1)</text>
-  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 145.1,254.4 235.2,112.7 325.4,232.6 415.5,243.5 505.6,287.1 595.8,265.3 685.9,221.7 776.0,287.1"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">sandbox-install (0)</text>
+  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 135.1,254.4 215.2,112.7 295.3,232.6 375.4,243.5 455.6,287.1 535.7,265.3 615.8,221.7 695.9,287.1 776.0,287.1"/>
   <rect fill="#d29922" x="212.5" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="226.5" y="45">SolarSystemSimulator (1)</text>
-  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="55.0,265.3 145.1,265.3 235.2,112.7 325.4,210.8 415.5,265.3 505.6,276.2 595.8,287.1 685.9,298.0 776.0,254.4"/>
+  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="55.0,265.3 135.1,265.3 215.2,112.7 295.3,210.8 375.4,265.3 455.6,276.2 535.7,287.1 615.8,298.0 695.9,254.4 776.0,298.0"/>
   <rect fill="#3fb950" x="402.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="416.5" y="45">vllm-bench (4)</text>
-  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 145.1,254.4 235.2,167.2 325.4,254.4 415.5,254.4 505.6,232.6 595.8,287.1 685.9,287.1 776.0,232.6"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="416.5" y="45">vllm-bench (0)</text>
+  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 135.1,254.4 215.2,167.2 295.3,254.4 375.4,254.4 455.6,232.6 535.7,287.1 615.8,287.1 695.9,232.6 776.0,298.0"/>
   <rect fill="#db61a2" x="527.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="541.5" y="45">mtp-quant-transplant (6)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="541.5" y="45">mtp-quant-transplant (0)</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="80" x2="55" y2="298"/>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="298" x2="776" y2="298"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="332">unique cloners per day, summed per week from Monday</text>

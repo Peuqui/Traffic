@@ -33,12 +33,12 @@
   <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="625.1,246.8 641.9,219.5 658.6,245.7 675.4,253.3 692.2,278.4 708.9,227.2 725.7,249.0 742.5,279.5 759.2,232.6 776.0,294.7"/>
   <rect fill="#db61a2" x="391.0" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (3)</text>
-  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="641.9,298.0 658.6,257.7 675.4,232.6 692.2,238.0 708.9,258.8 725.7,244.6 742.5,242.4 759.2,246.8 776.0,290.4"/>
+  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="641.9,298.0 658.6,257.7 675.4,232.6 692.2,238.0 708.9,258.8 725.7,244.6 742.5,242.4 759.2,246.8 776.0,287.1"/>
   <rect fill="#a371f7" x="509.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="523.5" y="45">Traffic (7)</text>
-  <polyline fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" points="625.1,294.7 641.9,259.9 658.6,240.2 675.4,292.5 692.2,293.6 708.9,292.5 725.7,295.8 742.5,280.6 759.2,296.9 776.0,298.0"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="523.5" y="45">Traffic (10)</text>
+  <polyline fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" points="625.1,294.7 641.9,259.9 658.6,240.2 675.4,292.5 692.2,293.6 708.9,292.5 725.7,295.8 742.5,280.6 759.2,296.9 776.0,295.8"/>
   <rect fill="#f0883e" x="55" y="52" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="61">Grafana-Dashboards (0)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="61">Grafana-Dashboards (2)</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="80" x2="55" y2="298"/>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="298" x2="776" y2="298"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="332">unique cloners per day, summed per week from Monday</text>

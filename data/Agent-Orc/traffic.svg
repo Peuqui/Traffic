@@ -9,8 +9,8 @@
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="114.0" text-anchor="end">4</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.28" x1="55" y1="60.0" x2="776" y2="60.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="64.0" text-anchor="end">6</text>
-  <rect fill="#2f81f7" x="352.1" y="85.0" width="54.8" height="125.0"/>
-  <rect fill="#2f81f7" x="568.4" y="185.0" width="54.8" height="25.0"/>
+  <rect fill="#2f81f7" x="325.0" y="85.0" width="49.8" height="125.0"/>
+  <rect fill="#2f81f7" x="521.7" y="185.0" width="49.8" height="25.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#6e7781" x="55" y="246">Unique cloners per day, summed</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.28" x1="55" y1="406.0" x2="776" y2="406.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="410.0" text-anchor="end">0</text>
@@ -20,24 +20,25 @@
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="310.0" text-anchor="end">200</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.28" x1="55" y1="256.0" x2="776" y2="256.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="260.0" text-anchor="end">300</text>
-  <rect fill="#8b949e" x="63.7" y="309.5" width="54.8" height="96.5"/>
-  <rect fill="#8b949e" x="135.8" y="265.5" width="54.8" height="140.5"/>
-  <rect fill="#8b949e" x="207.9" y="279.0" width="54.8" height="127.0"/>
-  <rect fill="#8b949e" x="280.0" y="339.5" width="54.8" height="66.5"/>
-  <rect fill="#8b949e" x="352.1" y="348.0" width="54.8" height="58.0"/>
-  <rect fill="#d29922" x="352.1" y="345.5" width="54.8" height="2.5"/>
-  <rect fill="#8b949e" x="424.2" y="319.5" width="54.8" height="86.5"/>
-  <rect fill="#8b949e" x="496.3" y="361.0" width="54.8" height="45.0"/>
-  <rect fill="#8b949e" x="568.4" y="379.0" width="54.8" height="27.0"/>
-  <rect fill="#d29922" x="568.4" y="378.5" width="54.8" height="0.5"/>
-  <rect fill="#8b949e" x="640.5" y="356.5" width="54.8" height="49.5"/>
-  <rect fill="#8b949e" x="712.6" y="375.5" width="54.8" height="30.5"/>
+  <rect fill="#8b949e" x="62.9" y="309.5" width="49.8" height="96.5"/>
+  <rect fill="#8b949e" x="128.4" y="265.5" width="49.8" height="140.5"/>
+  <rect fill="#8b949e" x="194.0" y="279.0" width="49.8" height="127.0"/>
+  <rect fill="#8b949e" x="259.5" y="339.5" width="49.8" height="66.5"/>
+  <rect fill="#8b949e" x="325.0" y="348.0" width="49.8" height="58.0"/>
+  <rect fill="#d29922" x="325.0" y="345.5" width="49.8" height="2.5"/>
+  <rect fill="#8b949e" x="390.6" y="319.5" width="49.8" height="86.5"/>
+  <rect fill="#8b949e" x="456.1" y="361.0" width="49.8" height="45.0"/>
+  <rect fill="#8b949e" x="521.7" y="379.0" width="49.8" height="27.0"/>
+  <rect fill="#d29922" x="521.7" y="378.5" width="49.8" height="0.5"/>
+  <rect fill="#8b949e" x="587.2" y="356.5" width="49.8" height="49.5"/>
+  <rect fill="#8b949e" x="652.8" y="375.5" width="49.8" height="30.5"/>
+  <rect fill="#8b949e" x="718.3" y="404.5" width="49.8" height="1.5"/>
   <rect fill="#d29922" x="540" y="237" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="554" y="246">possibly people</text>
   <rect fill="#8b949e" x="650" y="237" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="664" y="246">automated, at least</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="91.0" y="424" text-anchor="middle">Oct 2026</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="379.4" y="424" text-anchor="middle">Nov</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="739.9" y="424" text-anchor="middle">Dec</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="450">Peuqui/Agent-Orc &#183; 11.10.2026 &#8211; 13.12.2026 &#183; weeks from Monday, collected daily from the GitHub API</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="87.8" y="424" text-anchor="middle">Oct 2026</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="350.0" y="424" text-anchor="middle">Nov</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="677.7" y="424" text-anchor="middle">Dec</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="450">Peuqui/Agent-Orc &#183; 11.10.2026 &#8211; 15.12.2026 &#183; weeks from Monday, collected daily from the GitHub API</text>
 </svg>

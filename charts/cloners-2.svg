@@ -30,12 +30,12 @@
   <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="612.1,298.0 628.5,298.0 644.9,193.4 661.3,256.6 677.7,281.6 694.1,275.1 710.5,254.4 726.8,275.1 743.2,288.2 759.6,293.6 776.0,296.9"/>
   <rect fill="#3fb950" x="285.5" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="299.5" y="45">GPU-Orc (1)</text>
-  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="612.1,246.8 628.5,219.5 644.9,245.7 661.3,253.3 677.7,278.4 694.1,227.2 710.5,249.0 726.8,279.5 743.2,232.6 759.6,291.5 776.0,279.5"/>
+  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="612.1,246.8 628.5,219.5 644.9,245.7 661.3,253.3 677.7,278.4 694.1,227.2 710.5,249.0 726.8,279.5 743.2,232.6 759.6,291.5 776.0,274.0"/>
   <rect fill="#db61a2" x="391.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (17)</text>
-  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="628.5,298.0 644.9,257.7 661.3,232.6 677.7,238.0 694.1,258.8 710.5,244.6 726.8,242.4 743.2,246.8 759.6,268.6 776.0,282.7"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (22)</text>
+  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="628.5,298.0 644.9,257.7 661.3,232.6 677.7,238.0 694.1,258.8 710.5,244.6 726.8,242.4 743.2,246.8 759.6,268.6 776.0,268.6"/>
   <rect fill="#a371f7" x="516.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="530.0" y="45">Traffic (14)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="530.0" y="45">Traffic (27)</text>
   <polyline fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" points="612.1,294.7 628.5,259.9 644.9,240.2 661.3,292.5 677.7,293.6 694.1,292.5 710.5,295.8 726.8,280.6 743.2,296.9 759.6,290.4 776.0,296.9"/>
   <rect fill="#f0883e" x="55" y="52" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="61">Grafana-Dashboards (1)</text>

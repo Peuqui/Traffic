@@ -21,18 +21,21 @@
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="602.8" y="318" text-anchor="middle">Oct</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="675.3" y="318" text-anchor="middle">Nov</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="745.6" y="318" text-anchor="middle">Dec</text>
-  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,243.5 71.4,298.0 87.8,270.8 104.2,243.5 120.5,189.0 136.9,298.0 153.3,298.0 169.7,270.8 186.1,298.0 202.5,298.0 218.9,298.0 235.2,298.0 251.6,298.0 268.0,270.8 284.4,298.0 300.8,298.0 317.2,298.0 333.6,298.0 350.0,298.0 366.3,298.0 382.7,298.0 399.1,298.0 415.5,270.8 431.9,298.0 448.3,298.0 464.7,298.0 481.0,298.0 497.4,243.5 513.8,298.0 530.2,270.8 546.6,216.2 563.0,134.5 579.4,216.2 595.8,243.5 612.1,270.8 628.5,298.0 644.9,270.8 661.3,243.5 677.7,270.8 694.1,270.8 710.5,216.2 726.8,298.0 743.2,243.5 759.6,298.0 776.0,270.8"/>
+  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,243.5 71.4,298.0 87.8,270.8 104.2,243.5 120.5,189.0 136.9,298.0 153.3,298.0 169.7,270.8 186.1,298.0 202.5,298.0 218.9,298.0 235.2,298.0 251.6,298.0 268.0,270.8 284.4,298.0 300.8,298.0 317.2,298.0 333.6,298.0 350.0,298.0 366.3,298.0 382.7,298.0 399.1,298.0 415.5,270.8 431.9,298.0 448.3,298.0 464.7,298.0 481.0,298.0 497.4,243.5 513.8,298.0 530.2,270.8 546.6,216.2 563.0,134.5 579.4,216.2 595.8,243.5 612.1,270.8 628.5,298.0 644.9,270.8 661.3,243.5 677.7,270.8 694.1,270.8 710.5,216.2 726.8,298.0 743.2,243.5 759.6,298.0 776.0,243.5"/>
   <rect fill="#2f81f7" x="55" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">NarcoCalc (1)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">NarcoCalc (2)</text>
   <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="612.1,298.0 628.5,298.0 644.9,298.0 661.3,298.0 677.7,161.8 694.1,298.0 710.5,298.0 726.8,270.8 743.2,298.0 759.6,298.0 776.0,298.0"/>
   <rect fill="#d29922" x="173.5" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="187.5" y="45">Agent-Orc (0)</text>
   <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="612.1,270.8 628.5,270.8 644.9,270.8 661.3,243.5 677.7,243.5 694.1,298.0 710.5,298.0 726.8,298.0 743.2,298.0 759.6,298.0 776.0,298.0"/>
   <rect fill="#3fb950" x="292.0" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="306.0" y="45">mtp-quant-transplant (0)</text>
-  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="612.1,298.0 628.5,298.0 644.9,298.0 661.3,298.0 677.7,298.0 694.1,298.0 710.5,270.8 726.8,243.5 743.2,298.0 759.6,298.0 776.0,270.8"/>
+  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="644.9,298.0 661.3,298.0 677.7,298.0 694.1,298.0 710.5,298.0 726.8,270.8 743.2,298.0 759.6,298.0 776.0,243.5"/>
   <rect fill="#db61a2" x="482.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="496.0" y="45">STT-Suite (1)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="496.0" y="45">Mundwerk (2)</text>
+  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="612.1,298.0 628.5,298.0 644.9,298.0 661.3,298.0 677.7,298.0 694.1,298.0 710.5,270.8 726.8,243.5 743.2,298.0 759.6,298.0 776.0,270.8"/>
+  <rect fill="#a371f7" x="594.0" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="608.0" y="45">STT-Suite (1)</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="80" x2="55" y2="298"/>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="298" x2="776" y2="298"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="332">unique visitors per day, summed per week from Monday</text>

@@ -11,18 +11,18 @@
   <line stroke="#8b949e" stroke-width="1" opacity="0.28" x1="55" y1="80.0" x2="776" y2="80.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="84.0" text-anchor="end">20</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55.0" y="318" text-anchor="middle">Oct 2026</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="333.1" y="318" text-anchor="middle">Nov</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="642.1" y="318" text-anchor="middle">Dec</text>
-  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,287.1 127.1,210.8 199.2,101.8 271.3,232.6 343.4,265.3 415.5,243.5 487.6,287.1 559.7,287.1 631.8,287.1 703.9,287.1 776.0,287.1"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="307.8" y="318" text-anchor="middle">Nov</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="588.7" y="318" text-anchor="middle">Dec</text>
+  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,287.1 120.5,210.8 186.1,101.8 251.6,232.6 317.2,265.3 382.7,243.5 448.3,287.1 513.8,287.1 579.4,287.1 644.9,287.1 710.5,265.3"/>
   <rect fill="#2f81f7" x="55" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">sandbox-install (1)</text>
-  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 127.1,254.4 199.2,112.7 271.3,232.6 343.4,243.5 415.5,287.1 487.6,265.3 559.7,221.7 631.8,287.1 703.9,276.2 776.0,287.1"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">sandbox-install (3)</text>
+  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 120.5,254.4 186.1,112.7 251.6,232.6 317.2,243.5 382.7,287.1 448.3,265.3 513.8,221.7 579.4,287.1 644.9,276.2 710.5,287.1"/>
   <rect fill="#d29922" x="212.5" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="226.5" y="45">SolarSystemSimulator (1)</text>
-  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="55.0,265.3 127.1,265.3 199.2,112.7 271.3,210.8 343.4,265.3 415.5,276.2 487.6,287.1 559.7,298.0 631.8,254.4 703.9,276.2 776.0,265.3"/>
+  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="55.0,265.3 120.5,265.3 186.1,112.7 251.6,210.8 317.2,265.3 382.7,276.2 448.3,287.1 513.8,298.0 579.4,254.4 644.9,276.2 710.5,243.5 776.0,287.1"/>
   <rect fill="#3fb950" x="402.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="416.5" y="45">vllm-bench (3)</text>
-  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 127.1,254.4 199.2,167.2 271.3,254.4 343.4,254.4 415.5,232.6 487.6,287.1 559.7,287.1 631.8,232.6 703.9,287.1 776.0,276.2"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="416.5" y="45">vllm-bench (1)</text>
+  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="55.0,298.0 120.5,254.4 186.1,167.2 251.6,254.4 317.2,254.4 382.7,232.6 448.3,287.1 513.8,287.1 579.4,232.6 644.9,287.1 710.5,276.2 776.0,276.2"/>
   <rect fill="#db61a2" x="527.5" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="541.5" y="45">mtp-quant-transplant (2)</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="80" x2="55" y2="298"/>

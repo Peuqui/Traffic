@@ -11,8 +11,8 @@
 Views from each referring site in the 14 days up to the date, newest first. Days without a snapshot
 leave a gap.
 
-| Site | 22.12.2026 | 08.12.2026 | 24.11.2026 | 10.11.2026 | 27.10.2026 |
+| Site | 23.12.2026 | 09.12.2026 | 25.11.2026 | 11.11.2026 | 28.10.2026 |
 |---|---:|---:|---:|---:|---:|
-| Google | 1 | 1 |  |  |  |
+| Google |  | 1 |  |  |  |
 | github.com |  |  |  |  | 1 |
-| DuckDuckGo |  | 1 |  |  |  |
+| DuckDuckGo |  |  | 1 |  |  |

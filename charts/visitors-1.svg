@@ -9,22 +9,22 @@
   <line stroke="#8b949e" stroke-width="1" opacity="0.28" x1="55" y1="80.0" x2="776" y2="80.0"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="45" y="84.0" text-anchor="end">60</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55.0" y="318" text-anchor="middle">Feb 2026</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="101.8" y="318" text-anchor="middle">Mar</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="174.4" y="318" text-anchor="middle">Apr</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="244.6" y="318" text-anchor="middle">May</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="317.2" y="318" text-anchor="middle">Jun</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="387.4" y="318" text-anchor="middle">Jul</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="460.0" y="318" text-anchor="middle">Aug</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="532.5" y="318" text-anchor="middle">Sep</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="602.8" y="318" text-anchor="middle">Oct</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="675.3" y="318" text-anchor="middle">Nov</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="745.6" y="318" text-anchor="middle">Dec</text>
-  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,254.4 71.4,192.6 87.8,192.6 104.2,239.9 120.5,236.2 136.9,207.2 153.3,141.8 169.7,185.4 186.1,218.1 202.5,229.0 218.9,225.3 235.2,225.3 251.6,210.8 268.0,214.4 284.4,167.2 300.8,221.7 317.2,250.8 333.6,250.8 350.0,254.4 366.3,218.1 382.7,258.0 399.1,232.6 415.5,225.3 431.9,247.1 448.3,239.9 464.7,229.0 481.0,199.9 497.4,178.1 513.8,141.8 530.2,156.3 546.6,141.8 563.0,149.0 579.4,109.1 595.8,141.8 612.1,174.5 628.5,279.8 644.9,254.4 661.3,247.1 677.7,247.1 694.1,261.7 710.5,243.5 726.8,243.5 743.2,247.1 759.6,258.0 776.0,247.1"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="100.8" y="318" text-anchor="middle">Mar</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="171.7" y="318" text-anchor="middle">Apr</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="240.4" y="318" text-anchor="middle">May</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="311.4" y="318" text-anchor="middle">Jun</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="380.0" y="318" text-anchor="middle">Jul</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="451.0" y="318" text-anchor="middle">Aug</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="521.9" y="318" text-anchor="middle">Sep</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="590.6" y="318" text-anchor="middle">Oct</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="661.6" y="318" text-anchor="middle">Nov</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="730.2" y="318" text-anchor="middle">Dec</text>
+  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,254.4 71.0,192.6 87.0,192.6 103.1,239.9 119.1,236.2 135.1,207.2 151.1,141.8 167.2,185.4 183.2,218.1 199.2,229.0 215.2,225.3 231.2,225.3 247.3,210.8 263.3,214.4 279.3,167.2 295.3,221.7 311.4,250.8 327.4,250.8 343.4,254.4 359.4,218.1 375.4,258.0 391.5,232.6 407.5,225.3 423.5,247.1 439.5,239.9 455.6,229.0 471.6,199.9 487.6,178.1 503.6,141.8 519.6,156.3 535.7,141.8 551.7,149.0 567.7,109.1 583.7,141.8 599.8,174.5 615.8,279.8 631.8,254.4 647.8,247.1 663.8,247.1 679.9,261.7 695.9,243.5 711.9,243.5 727.9,247.1 744.0,258.0 760.0,247.1 776.0,290.7"/>
   <rect fill="#2f81f7" x="55" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">AIfred-Intelligence (14)</text>
-  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="55.0,283.5 71.4,276.2 87.8,276.2 104.2,261.7 120.5,276.2 136.9,268.9 153.3,247.1 169.7,261.7 186.1,239.9 202.5,279.8 218.9,272.6 235.2,287.1 251.6,290.7 268.0,283.5 284.4,287.1 300.8,287.1 317.2,290.7 333.6,287.1 350.0,287.1 366.3,290.7 382.7,294.4 399.1,290.7 415.5,290.7 431.9,294.4 448.3,294.4 464.7,290.7 481.0,287.1 497.4,290.7 513.8,279.8 530.2,294.4 546.6,298.0 563.0,294.4 579.4,287.1 595.8,258.0 612.1,283.5 628.5,287.1 644.9,279.8 661.3,276.2 677.7,294.4 694.1,287.1 710.5,272.6 726.8,276.2 743.2,279.8 759.6,290.7 776.0,283.5"/>
-  <rect fill="#d29922" x="245.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="259.0" y="45">AI-Connect (4)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">AIfred-Intelligence (2)</text>
+  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="55.0,283.5 71.0,276.2 87.0,276.2 103.1,261.7 119.1,276.2 135.1,268.9 151.1,247.1 167.2,261.7 183.2,239.9 199.2,279.8 215.2,272.6 231.2,287.1 247.3,290.7 263.3,283.5 279.3,287.1 295.3,287.1 311.4,290.7 327.4,287.1 343.4,287.1 359.4,290.7 375.4,294.4 391.5,290.7 407.5,290.7 423.5,294.4 439.5,294.4 455.6,290.7 471.6,287.1 487.6,290.7 503.6,279.8 519.6,294.4 535.7,298.0 551.7,294.4 567.7,287.1 583.7,258.0 599.8,283.5 615.8,287.1 631.8,279.8 647.8,276.2 663.8,294.4 679.9,287.1 695.9,272.6 711.9,276.2 727.9,279.8 744.0,290.7 760.0,283.5 776.0,298.0"/>
+  <rect fill="#d29922" x="238.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="252.5" y="45">AI-Connect (0)</text>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="80" x2="55" y2="298"/>
   <line stroke="#8b949e" stroke-width="1" opacity="0.55" x1="55" y1="298" x2="776" y2="298"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="332">unique visitors per day, summed per week from Monday</text>

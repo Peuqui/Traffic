@@ -33,7 +33,7 @@
   <rect fill="#8b949e" x="542.9" y="356.5" width="45.7" height="49.5"/>
   <rect fill="#8b949e" x="603.0" y="375.5" width="45.7" height="30.5"/>
   <rect fill="#8b949e" x="663.0" y="379.5" width="45.7" height="26.5"/>
-  <rect fill="#8b949e" x="723.1" y="373.0" width="45.7" height="33.0"/>
+  <rect fill="#8b949e" x="723.1" y="365.0" width="45.7" height="41.0"/>
   <rect fill="#d29922" x="540" y="237" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="554" y="246">possibly people</text>
   <rect fill="#8b949e" x="650" y="237" width="10" height="10"/>
@@ -41,5 +41,5 @@
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="85.0" y="424" text-anchor="middle">Oct 2026</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="325.4" y="424" text-anchor="middle">Nov</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="625.8" y="424" text-anchor="middle">Dec</text>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="450">Peuqui/Agent-Orc &#183; 11.10.2026 &#8211; 22.12.2026 &#183; weeks from Monday, collected daily from the GitHub API</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="55" y="450">Peuqui/Agent-Orc &#183; 11.10.2026 &#8211; 24.12.2026 &#183; weeks from Monday, collected daily from the GitHub API</text>
 </svg>

@@ -21,21 +21,21 @@
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="579.0" y="318" text-anchor="middle">Oct</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="648.4" y="318" text-anchor="middle">Nov</text>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="715.5" y="318" text-anchor="middle">Dec</text>
-  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,216.2 70.7,249.0 86.3,226.1 102.0,252.2 117.7,263.1 133.4,262.0 149.0,252.2 164.7,229.3 180.4,245.7 196.1,220.6 211.7,169.4 227.4,233.7 243.1,235.9 258.8,240.2 274.4,238.0 290.1,185.7 305.8,263.1 321.5,250.0 337.1,243.5 352.8,233.7 368.5,234.8 384.2,251.1 399.8,255.5 415.5,266.4 431.2,276.2 446.8,270.8 462.5,128.0 478.2,275.1 493.9,279.5 509.5,270.8 525.2,251.1 540.9,264.2 556.6,252.2 572.2,244.6 587.9,229.3 603.6,229.3 619.3,240.2 634.9,284.9 650.6,283.8 666.3,292.5 682.0,295.8 697.6,276.2 713.3,293.6 729.0,295.8 744.7,255.5 760.3,281.6"/>
+  <polyline fill="none" stroke="#2f81f7" stroke-width="2" stroke-linejoin="round" points="55.0,216.2 70.7,249.0 86.3,226.1 102.0,252.2 117.7,263.1 133.4,262.0 149.0,252.2 164.7,229.3 180.4,245.7 196.1,220.6 211.7,169.4 227.4,233.7 243.1,235.9 258.8,240.2 274.4,238.0 290.1,185.7 305.8,263.1 321.5,250.0 337.1,243.5 352.8,233.7 368.5,234.8 384.2,251.1 399.8,255.5 415.5,266.4 431.2,276.2 446.8,270.8 462.5,128.0 478.2,275.1 493.9,279.5 509.5,270.8 525.2,251.1 540.9,264.2 556.6,252.2 572.2,244.6 587.9,229.3 603.6,229.3 619.3,240.2 634.9,284.9 650.6,283.8 666.3,292.5 682.0,295.8 697.6,276.2 713.3,293.6 729.0,295.8 744.7,255.5 760.3,281.6 776.0,296.9"/>
   <rect fill="#2f81f7" x="55" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">NarcoCalc (15)</text>
-  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="619.3,298.0 634.9,298.0 650.6,184.6 666.3,247.9 682.0,291.5 697.6,290.4 713.3,278.4 729.0,292.5 744.7,167.2 760.3,274.0 776.0,296.9"/>
-  <rect fill="#d29922" x="180.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="194.0" y="45">Mundwerk (1)</text>
-  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="587.9,298.0 603.6,298.0 619.3,193.4 634.9,256.6 650.6,281.6 666.3,275.1 682.0,254.4 697.6,275.1 713.3,288.2 729.0,293.6 744.7,274.0 760.3,290.4"/>
-  <rect fill="#3fb950" x="292.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="306.0" y="45">GPU-Orc (7)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="45">NarcoCalc (1)</text>
+  <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="619.3,298.0 634.9,298.0 650.6,184.6 666.3,247.9 682.0,291.5 697.6,290.4 713.3,278.4 729.0,292.5 744.7,167.2 760.3,274.0 776.0,295.8"/>
+  <rect fill="#d29922" x="173.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="187.5" y="45">Mundwerk (2)</text>
+  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="587.9,298.0 603.6,298.0 619.3,193.4 634.9,256.6 650.6,281.6 666.3,275.1 682.0,254.4 697.6,275.1 713.3,288.2 729.0,293.6 744.7,274.0 760.3,290.4 776.0,294.7"/>
+  <rect fill="#3fb950" x="285.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="299.5" y="45">GPU-Orc (3)</text>
   <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="587.9,246.8 603.6,219.5 619.3,245.7 634.9,253.3 650.6,278.4 666.3,227.2 682.0,249.0 697.6,279.5 713.3,232.6 729.0,291.5 744.7,258.8 760.3,290.4 776.0,296.9"/>
-  <rect fill="#db61a2" x="397.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="411.5" y="45">STT-Suite (1)</text>
-  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="603.6,298.0 619.3,257.7 634.9,232.6 650.6,238.0 666.3,258.8 682.0,244.6 697.6,242.4 713.3,246.8 729.0,268.6 744.7,226.1 760.3,233.7 776.0,291.5"/>
-  <rect fill="#a371f7" x="516.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="530.0" y="45">Traffic (6)</text>
+  <rect fill="#db61a2" x="391.0" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (1)</text>
+  <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="603.6,298.0 619.3,257.7 634.9,232.6 650.6,238.0 666.3,258.8 682.0,244.6 697.6,242.4 713.3,246.8 729.0,268.6 744.7,226.1 760.3,233.7 776.0,280.6"/>
+  <rect fill="#a371f7" x="509.5" y="36" width="10" height="10"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="523.5" y="45">Traffic (16)</text>
   <polyline fill="none" stroke="#f0883e" stroke-width="2" stroke-linejoin="round" points="587.9,294.7 603.6,259.9 619.3,240.2 634.9,292.5 650.6,293.6 666.3,292.5 682.0,295.8 697.6,280.6 713.3,296.9 729.0,290.4 744.7,293.6 760.3,293.6 776.0,298.0"/>
   <rect fill="#f0883e" x="55" y="52" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="69" y="61">Grafana-Dashboards (0)</text>

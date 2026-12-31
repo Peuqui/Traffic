@@ -27,12 +27,12 @@
   <polyline fill="none" stroke="#d29922" stroke-width="2" stroke-linejoin="round" points="619.3,298.0 634.9,298.0 650.6,184.6 666.3,247.9 682.0,291.5 697.6,290.4 713.3,278.4 729.0,292.5 744.7,167.2 760.3,274.0 776.0,295.8"/>
   <rect fill="#d29922" x="173.5" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="187.5" y="45">Mundwerk (2)</text>
-  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="587.9,298.0 603.6,298.0 619.3,193.4 634.9,256.6 650.6,281.6 666.3,275.1 682.0,254.4 697.6,275.1 713.3,288.2 729.0,293.6 744.7,274.0 760.3,290.4 776.0,294.7"/>
+  <polyline fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" points="587.9,298.0 603.6,298.0 619.3,193.4 634.9,256.6 650.6,281.6 666.3,275.1 682.0,254.4 697.6,275.1 713.3,288.2 729.0,293.6 744.7,274.0 760.3,290.4 776.0,292.5"/>
   <rect fill="#3fb950" x="285.5" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="299.5" y="45">GPU-Orc (3)</text>
-  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="587.9,246.8 603.6,219.5 619.3,245.7 634.9,253.3 650.6,278.4 666.3,227.2 682.0,249.0 697.6,279.5 713.3,232.6 729.0,291.5 744.7,258.8 760.3,290.4 776.0,296.9"/>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="299.5" y="45">GPU-Orc (5)</text>
+  <polyline fill="none" stroke="#db61a2" stroke-width="2" stroke-linejoin="round" points="587.9,246.8 603.6,219.5 619.3,245.7 634.9,253.3 650.6,278.4 666.3,227.2 682.0,249.0 697.6,279.5 713.3,232.6 729.0,291.5 744.7,258.8 760.3,290.4 776.0,293.6"/>
   <rect fill="#db61a2" x="391.0" y="36" width="10" height="10"/>
-  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (1)</text>
+  <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="405.0" y="45">STT-Suite (4)</text>
   <polyline fill="none" stroke="#a371f7" stroke-width="2" stroke-linejoin="round" points="603.6,298.0 619.3,257.7 634.9,232.6 650.6,238.0 666.3,258.8 682.0,244.6 697.6,242.4 713.3,246.8 729.0,268.6 744.7,226.1 760.3,233.7 776.0,280.6"/>
   <rect fill="#a371f7" x="509.5" y="36" width="10" height="10"/>
   <text font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#6e7781" x="523.5" y="45">Traffic (16)</text>

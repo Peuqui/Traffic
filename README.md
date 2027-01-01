@@ -34,19 +34,19 @@ no names, no addresses. Repositories of a similar size share a chart; the groups
 | Repository | Stars | Forks | Visitors 14 d | Cloners 14 d | Automated, at least | Views since | Clones since | Release downloads |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | [Agent-Orc](data/Agent-Orc/README.md) | 2 | 0 | 1 | 190 | 99 % | 11 (11.10.2026) | 3725 (11.10.2026) | 0 |
-| [AI-Connect](data/AI-Connect/README.md) | 8 | 4 | 12 | 65 | 82 % | 297 (09.02.2026) | 4588 (09.02.2026) | 17 |
-| [AIfred-Intelligence](data/AIfred-Intelligence/README.md) | 40 | 3 | 21 | 211 | 90 % | 1635 (09.02.2026) | 44753 (09.02.2026) | 0 |
+| [AI-Connect](data/AI-Connect/README.md) | 8 | 4 | 12 | 40 | 70 % | 297 (09.02.2026) | 4588 (09.02.2026) | 17 |
+| [AIfred-Intelligence](data/AIfred-Intelligence/README.md) | 40 | 3 | 23 | 195 | 88 % | 1639 (09.02.2026) | 44772 (09.02.2026) | 0 |
 | [GPU-Orc](data/GPU-Orc/README.md) | 2 | 0 | 0 | 32 | 100 % | 2 (11.10.2026) | 485 (11.10.2026) | 0 |
-| [Grafana-Dashboards](data/Grafana-Dashboards/README.md) | 0 | 0 | 2 | 6 | 83 % | 5 (11.10.2026) | 221 (11.10.2026) | 0 |
-| [mtp-quant-transplant](data/mtp-quant-transplant/README.md) | 2 | 0 | 0 | 6 | 100 % | 8 (11.10.2026) | 53 (11.10.2026) | 0 |
+| [Grafana-Dashboards](data/Grafana-Dashboards/README.md) | 0 | 0 | 2 | 7 | 86 % | 5 (11.10.2026) | 222 (11.10.2026) | 0 |
+| [mtp-quant-transplant](data/mtp-quant-transplant/README.md) | 2 | 0 | 0 | 7 | 100 % | 8 (11.10.2026) | 56 (11.10.2026) | 0 |
 | [Mundwerk](data/Mundwerk/README.md) | 2 | 0 | 0 | 117 | 100 % | 4 (23.10.2026) | 1121 (23.10.2026) | 6 |
-| [NarcoCalc](data/NarcoCalc/README.md) | 1 | 0 | 4 | 52 | 94 % | 79 (09.02.2026) | 3381 (09.02.2026) | 0 |
-| [sandbox-install](data/sandbox-install/README.md) | 1 | 0 | 0 | 7 | 100 % | 4 (11.10.2026) | 64 (11.10.2026) | 0 |
+| [NarcoCalc](data/NarcoCalc/README.md) | 1 | 0 | 3 | 51 | 96 % | 79 (09.02.2026) | 3381 (09.02.2026) | 0 |
+| [sandbox-install](data/sandbox-install/README.md) | 1 | 0 | 1 | 6 | 100 % | 5 (11.10.2026) | 64 (11.10.2026) | 0 |
 | [SolarSystemSimulator](data/SolarSystemSimulator/README.md) | 1 | 0 | 0 | 4 | 100 % | 2 (11.10.2026) | 91 (11.10.2026) | 0 |
-| [STT-Suite](data/STT-Suite/README.md) | 1 | 0 | 0 | 25 | 100 % | 4 (11.10.2026) | 857 (11.10.2026) | 0 |
-| [Traffic](data/Traffic/README.md) | 2 | 0 | 0 | 127 | 100 % | 2 (12.10.2026) | 1030 (12.10.2026) | 0 |
-| [TTS-Suite](data/TTS-Suite/README.md) | 2 | 0 | 2 | 30 | 97 % | 4 (11.10.2026) | 1536 (11.10.2026) | 0 |
-| [vllm-bench](data/vllm-bench/README.md) | 0 | 0 | 0 | 8 | 100 % | 0 (10.10.2026) | 68 (10.10.2026) | 0 |
+| [STT-Suite](data/STT-Suite/README.md) | 1 | 0 | 0 | 15 | 100 % | 4 (11.10.2026) | 858 (11.10.2026) | 0 |
+| [Traffic](data/Traffic/README.md) | 2 | 0 | 0 | 123 | 100 % | 2 (12.10.2026) | 1060 (12.10.2026) | 0 |
+| [TTS-Suite](data/TTS-Suite/README.md) | 2 | 0 | 3 | 20 | 90 % | 5 (11.10.2026) | 1540 (11.10.2026) | 0 |
+| [vllm-bench](data/vllm-bench/README.md) | 0 | 0 | 0 | 6 | 100 % | 0 (10.10.2026) | 69 (10.10.2026) | 0 |
 
 - **Visitors, cloners 14 d:** unique per day, summed over the last 14 days (one person on two days
   counts twice; GitHub's own 14-day uniques are in each snapshot).

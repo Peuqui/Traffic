@@ -11,7 +11,7 @@
 Views from each referring site in the 14 days up to the date, newest first. Days without a snapshot
 leave a gap.
 
-| Site | 31.12.2026 | 17.12.2026 | 19.11.2026 | 05.11.2026 |
-|---|---:|---:|---:|---:|
-| com.reddit.frontpage |  |  | 2 |  |
-| github.com |  |  | 1 |  |
+| Site | 01.01.2027 | 18.12.2026 | 04.12.2026 | 20.11.2026 | 06.11.2026 |
+|---|---:|---:|---:|---:|---:|
+| github.com |  |  | 1 | 1 |  |
+| com.reddit.frontpage |  |  |  | 2 |  |
